@@ -186,7 +186,7 @@ export default function Navbar() {
               className="hidden lg:flex"
               style={{ alignItems: 'center', gap: 4 }}
             >
-              {navLinks.filter(l => l.to !== '/').map((link) => (
+              {navLinks.filter(l => l.to !== '/' && !isActive(l.to)).map((link) => (
                 <Link
                   key={link.to}
                   to={link.to}

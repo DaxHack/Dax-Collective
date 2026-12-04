@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRightIcon } from '@heroicons/react/24/outline';
 import ApprovedMediaGallery from '../components/ApprovedMediaGallery';
+import YhwhFeature from '../components/YhwhFeature';
 import GodsVesselQuotesSection from '../components/GodsVesselQuotes';
 import { countSectionPhotos } from '../data/mediaCounts';
 import { joinWaitlist, isWaitlistAvailable, WAITLIST_UNAVAILABLE_MESSAGE } from '../services/waitlistApi';
@@ -414,8 +415,9 @@ const GodsVesselPage = () => {
                 Names of God: The Dictionary Series &mdash; Phase One
               </div>
               <form
+                id="waitlist"
                 onSubmit={handleHeroWaitlist}
-                className="mt-8 flex max-w-md flex-col gap-3 sm:flex-row"
+                className="mt-8 flex max-w-md scroll-mt-24 flex-col gap-3 sm:flex-row"
               >
                 <input
                   type="email"
@@ -476,6 +478,9 @@ const GodsVesselPage = () => {
             </motion.div>
           </div>
         </section>
+
+        {/* ── 1b. FLAGSHIP PRODUCT (YHWH Washed Tee) ──────────────────────── */}
+        <YhwhFeature />
 
         {/* ── 2. COLLECTION INTRO ─────────────────────────────────────────── */}
         <section className="border-b border-stone-200 bg-[#EFEAD9]">
